@@ -1,0 +1,18 @@
+# Notebook runtime
+jupyterlab
+ipykernel
+ipython
+
+# Numerical computing and visualisation
+numpy
+matplotlib
+imageio
+pillow
+
+# Reinforcement-learning environments used by the notebooks
+# - box2d: LunarLander
+# - toy-text: FrozenLake and CliffWalking
+gymnasium[box2d,toy-text]
+
+# Deep-learning models used by the DQN, policy-gradient, and behaviour-cloning notebooks
+torch
